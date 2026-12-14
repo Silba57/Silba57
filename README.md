@@ -3,11 +3,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:6366f1&height=120&section=header" width="100%"/>
 
 <h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Basile+Rosier+%F0%9F%91%8B;Full-Stack+Developer;AI+%26+SaaS+Builder;Cybersecurity+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Basile+Rosier+%F0%9F%91%8B;Software+Engineering+Student;Web+%26+AI+Developer;Computer+Vision+Tinkerer" alt="Typing SVG" />
 </h1>
 
 <p>
-  <em>IT Engineering Student @ CESI Nancy &nbsp;·&nbsp; Work-Study Web Dev @ Indorama Ventures &nbsp;·&nbsp; Building things that matter</em>
+  <em>Software Engineering Student @ CESI Nancy &nbsp;·&nbsp; Apprentice Developer @ IndoNova (Indorama Ventures)</em>
 </p>
 
 <p>
@@ -28,11 +28,16 @@
 
 ```ts
 const basile = {
-  location:  "Nancy, France 🇫🇷",
-  education: "Bac+5 IT Engineering — CESI Nancy (2027)",
-  currently: "Building Folio · Looking for an international internship (May 2026)",
-  languages: ["French 🇫🇷 (native)", "English 🇬🇧 (B2 — TOEIC 800)"],
-  interests: ["AI/LLM tooling", "SaaS products", "Cybersecurity", "DevOps"],
+  location:   "Nancy, France 🇫🇷",
+  education:  "Master's-level Software Engineering degree, CESI Nancy (Sept. 2027)",
+  experience: [
+    "Apprentice developer, IndoNova Neufchâteau (since 2024)",
+    "AI intern, Neural AI, Malta (summer 2026)",
+    "Research project on JEPA models, CESI LINEACT (2026)",
+  ],
+  lookingFor: "Full-time software engineering role in Switzerland 🇨🇭, from October 2027",
+  languages:  ["French (native)", "English (B2, TOEIC 800)"],
+  interests:  ["Applied AI", "Computer vision", "Web apps", "Network security"],
 };
 ```
 
@@ -71,20 +76,21 @@ const basile = {
 
 ## 🚀 Featured Projects
 
-### 🗂️ [Folio](https://github.com/Silba57/folio) — AI-powered CV & Cover Letter Generator
-> SaaS platform that generates tailored CVs and cover letters using Claude AI.  
-> **Stack:** Next.js · TypeScript · Supabase · Stripe · Anthropic API  
-> `In progress`
+### 🏉 [GainLine](https://github.com/Silba57/gainline): AI rugby analytics from a single phone video
+> Tracks players in real metres: YOLO26 detection, 3D camera calibration, Kalman/RTS smoothing, advantage line and defensive gaps.  
+> **Stack:** Python · OpenCV · Ultralytics YOLO · NumPy · static HTML/JS dashboard  
+> **[▶ Live dashboard](https://silba57.github.io/gainline/)**
+
+### 🏭 Plant operations web app: work-study project
+> Lead developer of the internal Symfony application of a recycling plant: production planning, work permits, safety and HR.  
+> **Stack:** Symfony 7 · PHP 8 · Doctrine · Twig · Stimulus · SQL Server  
+> `Private, company code`
 
 ---
 
-## 🐍 Contributions
+## 🐍 Activity
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Silba57&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9" height="160"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Silba57&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=c9d1d9" height="160"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Silba57/Silba57/output/github-contribution-grid-snake-dark.svg"/>
@@ -100,6 +106,6 @@ const basile = {
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f0f0f&height=80&section=footer" width="100%"/>
 
-<sub>Open to international internship opportunities — Switzerland 🇨🇭 · Luxembourg 🇱🇺 · Malta 🇲🇹 · Singapore 🇸🇬</sub>
+<sub>Open to full-time opportunities in Switzerland 🇨🇭 from October 2027</sub>
 
 </div>
