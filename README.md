@@ -3,11 +3,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:6366f1&height=120&section=header" width="100%"/>
 
 <h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Basile+Rosier+%F0%9F%91%8B;Software+Engineering+Student;Web+%26+AI+Developer;Computer+Vision+Tinkerer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Basile+Rosier+%F0%9F%91%8B;Computer+Science+Engineering+Student;Web+%26+AI+Developer;Computer+Vision+Tinkerer" alt="Typing SVG" />
 </h1>
 
 <p>
-  <em>Software Engineering Student @ CESI Nancy &nbsp;·&nbsp; Apprentice Developer @ IndoNova (Indorama Ventures)</em>
+  <em>Computer Science Engineering Student @ CESI Nancy &nbsp;·&nbsp; Apprentice Developer @ IndoNova (Indorama Ventures)</em>
 </p>
 
 <p>
@@ -29,13 +29,13 @@
 ```ts
 const basile = {
   location:   "Nancy, France 🇫🇷",
-  education:  "Master's-level Software Engineering degree, CESI Nancy (Sept. 2027)",
+  education:  "Master's-level Engineering degree in Computer Science, CESI Nancy (Sept. 2027)",
   experience: [
     "Apprentice developer, IndoNova Neufchâteau (since 2024)",
     "AI intern, Neural AI, Malta (summer 2026)",
     "Research project on JEPA models, CESI LINEACT (2026)",
   ],
-  lookingFor: "Full-time software engineering role in Switzerland 🇨🇭, from October 2027",
+  lookingFor: "Full-time role in tech (web, data or AI) in Switzerland 🇨🇭, from October 2027",
   languages:  ["French (native)", "English (B2, TOEIC 800)"],
   interests:  ["Applied AI", "Computer vision", "Web apps", "Network security"],
 };
