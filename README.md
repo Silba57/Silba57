@@ -15,8 +15,8 @@
     <img src="https://img.shields.io/badge/LinkedIn-basile--rosier-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://github.com/Silba57" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Silba57-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/basile-rosier" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-basile--rosier-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -76,10 +76,10 @@ const basile = {
 
 ## 🚀 Featured Projects
 
-### 🏉 [GainLine](https://github.com/Silba57/gainline): AI rugby analytics from a single phone video
+### 🏉 [GainLine](https://github.com/basile-rosier/gainline): AI rugby analytics from a single phone video
 > Tracks players in real metres: YOLO26 detection, 3D camera calibration, Kalman/RTS smoothing, advantage line and defensive gaps.  
 > **Stack:** Python · OpenCV · Ultralytics YOLO · NumPy · static HTML/JS dashboard  
-> **[▶ Live dashboard](https://silba57.github.io/gainline/)**
+> **[▶ Live dashboard](https://basile-rosier.github.io/gainline/)**
 
 ### 🏭 Plant operations web app: work-study project
 > Lead developer of the internal Symfony application of a recycling plant: production planning, work permits, safety and HR.  
@@ -93,9 +93,9 @@ const basile = {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Silba57/Silba57/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Silba57/Silba57/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Silba57/Silba57/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/basile-rosier/basile-rosier/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/basile-rosier/basile-rosier/output/github-contribution-grid-snake.svg"/>
+  <img alt="snake animation" src="https://raw.githubusercontent.com/basile-rosier/basile-rosier/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
